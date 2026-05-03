@@ -1,0 +1,26 @@
+add_newline = true
+format = """
+[╭─](bold #7aa2f7)$username[@](#565f89)$hostname $directory$git_branch$git_status
+[╰─λ](bold #bb9af7) """
+
+[username]
+show_always = true
+style_user = "bold #7aa2f7"
+format = "[$user]($style)"
+
+[hostname]
+ssh_only = false
+style = "bold #bb9af7"
+format = "[$hostname]($style)"
+
+[directory]
+style = "bold #7dcfff"
+truncation_length = 3
+truncate_to_repo = true
+
+[git_branch]
+symbol = " "
+style = "bold #9ece6a"
+
+[git_status]
+style = "bold #f7768e"

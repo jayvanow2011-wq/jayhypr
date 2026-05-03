@@ -1,0 +1,97 @@
+* {
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 13px;
+}
+
+.control-center {
+  background: rgba(26, 27, 38, 0.92);
+  border: 1px solid rgba(122,162,247,0.3);
+  border-radius: 16px;
+  padding: 14px;
+  color: #c0caf5;
+}
+
+.control-center-list { background: transparent; }
+
+.widget-title { font-size: 18px; color: #c0caf5; margin: 6px 4px 10px 4px; }
+.widget-title > button {
+  background: rgba(247,118,142,0.15);
+  color: #f7768e;
+  border: none;
+  border-radius: 8px;
+  padding: 4px 10px;
+}
+
+.widget-dnd {
+  background: rgba(36,40,59,0.7);
+  border-radius: 12px;
+  padding: 10px 14px;
+  margin: 6px 0;
+  color: #c0caf5;
+}
+.widget-dnd > switch {
+  background: #414868;
+  border-radius: 14px;
+  border: none;
+}
+.widget-dnd > switch:checked { background: #7aa2f7; }
+
+.widget-buttons-grid {
+  background: rgba(36,40,59,0.7);
+  border-radius: 14px;
+  padding: 10px;
+  margin: 6px 0;
+}
+.widget-buttons-grid > flowbox > flowboxchild > button {
+  background: rgba(122,162,247,0.08);
+  color: #c0caf5;
+  border: none;
+  border-radius: 12px;
+  margin: 4px;
+  padding: 10px;
+  font-size: 18px;
+}
+.widget-buttons-grid > flowbox > flowboxchild > button:hover {
+  background: linear-gradient(135deg, #7aa2f7, #bb9af7);
+  color: #1a1b26;
+}
+
+.widget-volume, .widget-backlight {
+  background: rgba(36,40,59,0.7);
+  border-radius: 12px;
+  padding: 10px 14px;
+  margin: 6px 0;
+}
+trough { background: #24283b; border-radius: 10px; min-height: 6px; }
+highlight { background: linear-gradient(90deg, #7aa2f7, #bb9af7); border-radius: 10px; }
+slider { background: #c0caf5; border-radius: 50%; min-height: 14px; min-width: 14px; }
+
+.widget-mpris {
+  background: rgba(36,40,59,0.7);
+  border-radius: 14px;
+  padding: 10px;
+  margin: 6px 0;
+}
+.widget-mpris-player { padding: 6px; border-radius: 10px; }
+.widget-mpris-title { color: #c0caf5; font-weight: 700; }
+.widget-mpris-subtitle { color: #565f89; font-size: 11px; }
+
+/* notifications */
+.notification-row { background: transparent; padding: 4px 0; }
+.notification-background .notification {
+  background: rgba(36,40,59,0.85);
+  border: 1px solid rgba(122,162,247,0.2);
+  border-radius: 12px;
+  margin: 4px 2px;
+  color: #c0caf5;
+}
+.notification-background .notification.critical {
+  border-color: #f7768e;
+}
+.notification-content { padding: 10px; }
+.summary { color: #c0caf5; font-weight: 700; }
+.body { color: #a9b1d6; }
+.close-button {
+  background: transparent; color: #f7768e; border: none;
+}
+.close-button:hover { background: rgba(247,118,142,0.15); border-radius: 8px; }

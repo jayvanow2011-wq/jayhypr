@@ -1,0 +1,1 @@
+Drop a JPG/PNG here named `wall.jpg` (or edit ~/.config/hypr/hyprland.conf swww line).

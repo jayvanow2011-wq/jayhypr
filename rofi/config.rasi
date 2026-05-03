@@ -1,0 +1,53 @@
+configuration {
+    modi: "drun,run,window";
+    show-icons: true;
+    icon-theme: "Papirus-Dark";
+    display-drun: " Apps";
+    display-run:  " Run";
+    display-window: " Win";
+    drun-display-format: "{name}";
+    sidebar-mode: false;
+}
+@theme "/dev/null"
+
+* {
+    bg:        #1a1b26;
+    bg-alt:    #24283b;
+    fg:        #c0caf5;
+    muted:     #565f89;
+    accent:    #7aa2f7;
+    accent2:   #bb9af7;
+    urgent:    #f7768e;
+
+    background-color: transparent;
+    text-color: @fg;
+    font: "JetBrainsMono Nerd Font 12";
+}
+
+window {
+    transparency: "real";
+    background-color: rgba(26, 27, 38, 0.92);
+    border: 2px;
+    border-color: @accent;
+    border-radius: 16px;
+    width: 540px;
+    padding: 18px;
+}
+mainbox { children: [ inputbar, listview ]; spacing: 14px; }
+inputbar {
+    background-color: @bg-alt;
+    border-radius: 10px;
+    padding: 10px 14px;
+    children: [ prompt, entry ];
+}
+prompt { text-color: @accent; padding: 0 8px 0 0; }
+entry  { placeholder: "Search…"; placeholder-color: @muted; }
+
+listview { lines: 8; columns: 1; spacing: 4px; cycle: true; }
+element { padding: 8px 12px; border-radius: 8px; }
+element selected {
+    background-color: @accent;
+    text-color: @bg;
+}
+element-icon { size: 22px; padding: 0 10px 0 0; background-color: transparent; }
+element-text { vertical-align: 0.5; background-color: transparent; text-color: inherit; }
